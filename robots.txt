@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xrurika.github.io/Leah-Chang/sitemap.xml
